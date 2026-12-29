@@ -1,0 +1,133 @@
+/* =========================================================
+   BEARY'S CAFE — KITCHEN DISPLAY THEME
+   ========================================================= */
+.kds-wrap {
+  position: relative;
+  z-index: 2;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px clamp(16px, 3vw, 40px) 72px;
+}
+
+.kds-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 20px;
+}
+
+.kds-head h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.kds-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.kds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 16px;
+}
+
+.ticket {
+  background: rgba(255, 253, 248, 0.94);
+  border: 1px solid var(--hairline);
+  border-top: 4px solid var(--sage-dark);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 8px 24px rgba(39, 43, 36, 0.06);
+}
+
+.ticket.is-new {
+  border-top-color: var(--terracotta);
+}
+
+.ticket.is-cooking {
+  border-top-color: var(--honey);
+}
+
+.ticket.is-ready {
+  border-top-color: #3f6d4e;
+}
+
+.ticket-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed rgba(39, 43, 36, 0.22);
+}
+
+.ticket-table {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.ticket-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.ticket-items li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(39, 43, 36, 0.08);
+}
+
+.ticket-items li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.ticket-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.ticket-actions .btn {
+  flex: 1 1 auto;
+  text-align: center;
+}
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(280px, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.board .col[data-queue="new"]     { order: 1; }
+.board .col[data-queue="cooking"] { order: 2; }
+.board .col[data-queue="ready"]   { order: 3; }
+
+@media (max-width: 900px) {
+  .board {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Order at your table · Beary’s Cafe</title>
+  <meta name="theme-color" content="#0f0d15">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/shared/theme.css">
+  <link rel="stylesheet" href="/customer/customer.css">
+</head>
+<body>
+  <section class="cafe-hero" aria-label="Welcome">
+    <div class="cafe-hero-inner">
+      <p class="cafe-kicker">YOUR BRIGHT NEIGHBOURHOOD CAFÉ</p>
+      <h1 class="cafe-hero-title" id="heroTitle">Beary’s<br>Cafe</h1>
+      <p class="cafe-hero-sub">
+        Fresh bakes for bright, buttery mornings.<br>
+        Warm tables for good coffee and even better company.
+      </p>
+      <a class="cafe-hero-cta" href="#app">Discover the cafe ↓</a>
+    </div>
+  </section>
+
+  <canvas id="honeycomb-bg" aria-hidden="true"></canvas>
+  <header class="top"><div class="brand"><i>▦</i><span id="brandName">Beary’s Cafe</span></div></header>
+  <main id="app"><div class="empty">Loading menu…</div></main>
+
+  <footer class="cafe-outro" aria-label="Closing">
+    <div class="cafe-outro-inner">
+      <div class="cafe-outro-mark" aria-hidden="true">✦</div>
+      <p class="cafe-outro-quote">Come hungry. Leave happy.</p>
+      <p class="cafe-outro-meta">Beary’s Cafe · Bengaluru</p>
+    </div>
+  </footer>
+
+  <script src="/shared/shared.js"></script>
+  <script src="/shared/honeycomb.js"></script>
+  <script src="/customer/customer.js"></script>
+</body>
+</html>

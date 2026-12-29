@@ -1,0 +1,38 @@
+/* Kitchen display: waiter calls and the three-column order board. */
+
+main { max-width: 1360px; padding: 28px clamp(16px, 4vw, 48px) 120px; }
+header.top { justify-content: flex-start; }
+
+.head { margin-bottom: 14px; }
+main .head h1 { font-size: 22px; }
+.calls { margin-bottom: 14px; }
+
+.board { display: grid; grid-template-columns: repeat(3, minmax(280px, 1fr)); gap: 16px; align-items: start; }
+.col { background: var(--panel); border: 1px solid var(--hairline); border-radius: 16px; padding: 12px; display: flex; flex-direction: column; gap: 10px; min-height: 260px; }
+
+.hd { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 6px 12px; border-radius: 9px; display: flex; justify-content: space-between; }
+.hd.new { background: var(--terracotta); color: #fbf8f1; }
+.hd.cooking { background: #ff6b3d; color: #1a0800; }
+.hd.ready { background: var(--ok); color: #00140d; }
+
+.ticket {
+  background: rgba(255, 253, 248, 0.94);
+  border: 1px solid var(--hairline);
+  border-top: 4px solid var(--sage-dark);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 8px 24px rgba(39, 43, 36, 0.06);
+}
+
+.ticket .h { display: flex; justify-content: space-between; font-weight: 800; }
+.ticket ul { margin: 0; padding: 0; list-style: none; font-size: 13px; }
+.ticket .tm { font-size: 11px; font-variant-numeric: tabular-nums; opacity: .7; }
+.ticket .btn { background: var(--ink); color: var(--paper); font-size: 12px; padding: 8px; }
+.ticket .cancel { border: 1px solid var(--ink); border-radius: 9px; padding: 6px; font-size: 12px; font-weight: 600; color: var(--ink); }
+.late .tm { color: #c0392b; opacity: 1; font-weight: 700; }
+
+@media (max-width: 900px) { .board { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .col { min-height: 0; } }
